@@ -2,7 +2,7 @@
 
 Welcome to the SwiftFox documentation.
 
-SwiftFox is a lightweight JavaScript project organized around two main modules: **Litefox** and **Softfox**.
+SwiftFox is a lightweight JavaScript project organized around two main modules: **LiteFox** and **SoftFox** and **SmartFox**.
 
 ## Start Here
 
@@ -12,11 +12,10 @@ SwiftFox is a lightweight JavaScript project organized around two main modules: 
 
 ## Project Overview
 
-- [Architecture](Architecture)
 - [Modules](Modules)
-  - [Litefox](Litefox)
-  - [Softfox](Softfox)
-
+  - [LiteFox](LiteFox)
+  - [SoftFox](SoftFox)
+  - [SmartFox](SmartFox)
 ## Help
 
 - [Troubleshooting](Troubleshooting)
